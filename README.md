@@ -43,10 +43,10 @@
     <td align="center" width="500">
       <h3>♡ Portfolio Website</h3>
       <p>
-        Personal portfolio website built with Tailwind CSS.
+        Personal portfolio website built with Tailwind CSS Neo-Brutalism.
         A project showcasing my work, skills, and creativity.
       </p>
-      <a href="https://github.com/eshrecap/portfolio-tailwind-css">
+      <a href="https://github.com/eshrecap/portfolio-sasi">
         <img src="https://img.shields.io/badge/View_Repository-f590d5?style=for-the-badge&logo=github&logoColor=0d1117" />
       </a>
     </td>
